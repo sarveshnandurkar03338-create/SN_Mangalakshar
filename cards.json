@@ -1,0 +1,38 @@
+[
+  {
+    "id": "SN001",
+    "name": "Traditional Marathi Wedding Card",
+    "category": "Traditional",
+    "price": "",
+    "description": "A classic traditional invitation design. Contact us for details and customization.",
+    "image": "images/card-1.jpg",
+    "featured": true
+  },
+  {
+    "id": "SN002",
+    "name": "Royal Gold Wedding Invitation",
+    "category": "Premium",
+    "price": "",
+    "description": "An elegant premium-style invitation for your special occasion.",
+    "image": "images/card-2.jpg",
+    "featured": true
+  },
+  {
+    "id": "SN003",
+    "name": "Simple Elegant Wedding Card",
+    "category": "Simple",
+    "price": "",
+    "description": "A clean and elegant design. Ask us about available colours and printing options.",
+    "image": "images/card-3.jpg",
+    "featured": false
+  },
+  {
+    "id": "SN004",
+    "name": "Designer Wedding Invitation",
+    "category": "Designer",
+    "price": "",
+    "description": "A designer invitation that can be discussed and customized to your requirements.",
+    "image": "images/card-4.jpg",
+    "featured": false
+  }
+]
